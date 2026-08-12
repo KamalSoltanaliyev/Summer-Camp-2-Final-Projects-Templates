@@ -1,0 +1,299 @@
+/* General styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #141414;
+    color: #ffffff;
+}
+
+a {
+    text-decoration: none;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000000;
+    padding: 20px 40px;
+}
+
+.logo {
+    color: #e63946;
+    font-size: 30px;
+}
+
+header nav a {
+    color: #ffffff;
+    margin: 0 15px;
+    font-size: 16px;
+}
+
+header nav a:hover {
+    color: #e63946;
+}
+
+.sign-in-button {
+    background-color: #e63946;
+    color: #ffffff;
+    padding: 8px 20px;
+    border-radius: 6px;
+}
+
+.sign-in-button:hover {
+    background-color: #b32b39;
+}
+
+/* Hero */
+
+.hero {
+    background-color: #2b2b2b;
+    padding: 100px 40px;
+}
+
+.hero h2 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero-description {
+    font-size: 18px;
+    color: #cccccc;
+    max-width: 500px;
+    margin-bottom: 15px;
+}
+
+.hero-info {
+    color: #aaaaaa;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.hero-buttons a {
+    display: inline-block;
+    padding: 14px 30px;
+    border-radius: 6px;
+    font-size: 18px;
+    margin-right: 15px;
+}
+
+.play-button {
+    background-color: #ffffff;
+    color: #141414;
+}
+
+.play-button:hover {
+    background-color: #cccccc;
+}
+
+.info-button {
+    background-color: #4d4d4d;
+    color: #ffffff;
+}
+
+.info-button:hover {
+    background-color: #666666;
+}
+
+/* Genres */
+
+.genres {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.genre-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.genre-card {
+    background-color: #2b2b2b;
+    padding: 25px 35px;
+    margin: 10px;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.genre-card:hover {
+    color: #e63946;
+}
+
+/* Movie sections */
+
+.movies {
+    padding: 40px;
+}
+
+.movie-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Movie cards */
+
+.movie-card {
+    background-color: #1f1f1f;
+    width: 220px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.movie-card:hover {
+    transform: scale(1.05);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 140px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.movie-card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.movie-card p {
+    font-size: 14px;
+    color: #aaaaaa;
+    margin-bottom: 12px;
+}
+
+.movie-card a {
+    display: block;
+    background-color: #e63946;
+    color: #ffffff;
+    padding: 8px 0;
+    border-radius: 6px;
+}
+
+.movie-card a:hover {
+    background-color: #b32b39;
+}
+
+/* Directors */
+
+.directors {
+    padding: 40px;
+    text-align: center;
+}
+
+.director-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.director-card {
+    background-color: #1f1f1f;
+    width: 200px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.director-card:hover {
+    transform: scale(1.05);
+}
+
+.director-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 12px;
+}
+
+.director-card h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.director-card p {
+    font-size: 13px;
+    color: #aaaaaa;
+}
+
+/* Footer */
+
+footer {
+    background-color: #000000;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 40px;
+}
+
+footer h2 {
+    color: #e63946;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #cccccc;
+    margin-bottom: 20px;
+}
+
+footer nav a {
+    color: #ffffff;
+    margin: 0 10px;
+}
+
+footer nav a:hover {
+    color: #e63946;
+}
+
+.copyright {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #888888;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header nav a {
+        margin: 5px 10px;
+    }
+
+    .hero {
+        padding: 60px 20px;
+        text-align: center;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .hero-description {
+        max-width: 100%;
+    }
+
+    .movie-container {
+        justify-content: center;
+    }
+
+}

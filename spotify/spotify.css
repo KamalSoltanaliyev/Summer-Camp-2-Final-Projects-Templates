@@ -1,0 +1,432 @@
+/* General styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #ffffff;
+    padding-bottom: 90px;
+}
+
+a {
+    text-decoration: none;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000000;
+    padding: 20px 40px;
+}
+
+.logo {
+    color: #1ed760;
+    font-size: 26px;
+}
+
+header nav a {
+    color: #ffffff;
+    margin: 0 15px;
+    font-size: 16px;
+}
+
+header nav a:hover {
+    color: #1ed760;
+}
+
+.login-button {
+    background-color: #1ed760;
+    color: #000000;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 15px;
+}
+
+.login-button:hover {
+    background-color: #17b350;
+}
+
+/* Hero */
+
+.hero {
+    background-color: #1a1a1a;
+    padding: 100px 40px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 44px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #b3b3b3;
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+}
+
+.hero-buttons a {
+    display: inline-block;
+    padding: 14px 30px;
+    border-radius: 30px;
+    font-size: 17px;
+    margin: 0 10px;
+}
+
+.start-button {
+    background-color: #1ed760;
+    color: #000000;
+}
+
+.start-button:hover {
+    background-color: #17b350;
+}
+
+.explore-button {
+    background-color: #333333;
+    color: #ffffff;
+}
+
+.explore-button:hover {
+    background-color: #4d4d4d;
+}
+
+/* Genres */
+
+.genres {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.genre-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.genre {
+    background-color: #1e1e1e;
+    padding: 25px 35px;
+    margin: 10px;
+    border-radius: 10px;
+    font-size: 17px;
+}
+
+.genre:hover {
+    background-color: #1ed760;
+    color: #000000;
+}
+
+/* Songs */
+
+.songs {
+    padding: 40px;
+}
+
+.song-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.song-card {
+    background-color: #1a1a1a;
+    width: 200px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.song-card:hover {
+    transform: translateY(-5px);
+}
+
+.song-card img {
+    width: 100%;
+    height: 150px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.song-card h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.song-card p {
+    font-size: 14px;
+    color: #b3b3b3;
+    margin-bottom: 12px;
+}
+
+/* Artists */
+
+.artists {
+    padding: 40px;
+    background-color: #181818;
+}
+
+.artist-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.artist-card {
+    background-color: #1e1e1e;
+    width: 180px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.artist-card:hover {
+    transform: translateY(-5px);
+}
+
+.artist-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 12px;
+}
+
+.artist-card h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+/* Playlists */
+
+.playlists {
+    padding: 40px;
+}
+
+.playlist-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.playlist-card {
+    background-color: #1a1a1a;
+    width: 220px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.playlist-card:hover {
+    transform: translateY(-5px);
+}
+
+.playlist-card img {
+    width: 100%;
+    height: 150px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.playlist-card h3 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.playlist-card p {
+    font-size: 14px;
+    color: #b3b3b3;
+    margin-bottom: 12px;
+}
+
+/* Albums */
+
+.albums {
+    padding: 40px;
+    background-color: #181818;
+}
+
+.album-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.album-card {
+    background-color: #1e1e1e;
+    width: 200px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.album-card:hover {
+    transform: translateY(-5px);
+}
+
+.album-card img {
+    width: 100%;
+    height: 150px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.album-card h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.album-card p {
+    font-size: 14px;
+    color: #b3b3b3;
+    margin-bottom: 12px;
+}
+
+/* Shared listen button */
+
+.listen-button {
+    display: block;
+    background-color: #1ed760;
+    color: #000000;
+    padding: 8px 0;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.listen-button:hover {
+    background-color: #17b350;
+}
+
+/* Player (visual only) */
+
+.player {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #000000;
+    display: flex;
+    align-items: center;
+    padding: 10px 30px;
+    border-top: 1px solid #282828;
+}
+
+.player img {
+    width: 55px;
+    height: 55px;
+    border-radius: 6px;
+    margin-right: 15px;
+}
+
+.player-info h4 {
+    font-size: 15px;
+}
+
+.player-info p {
+    font-size: 13px;
+    color: #b3b3b3;
+}
+
+.player-controls {
+    display: flex;
+    margin-left: auto;
+}
+
+.player-controls a {
+    color: #ffffff;
+    margin: 0 12px;
+    font-size: 14px;
+}
+
+.player-controls a:hover {
+    color: #1ed760;
+}
+
+/* Footer */
+
+footer {
+    background-color: #000000;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 40px;
+}
+
+footer h2 {
+    color: #1ed760;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #b3b3b3;
+    margin-bottom: 20px;
+}
+
+footer nav a {
+    color: #ffffff;
+    margin: 0 10px;
+}
+
+footer nav a:hover {
+    color: #1ed760;
+}
+
+.copyright {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #888888;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header nav a {
+        margin: 5px 10px;
+    }
+
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .song-container,
+    .artist-container,
+    .playlist-container,
+    .album-container {
+        justify-content: center;
+    }
+
+    .player {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .player-controls {
+        margin: 10px 0 0 0;
+    }
+
+}
